@@ -1,0 +1,165 @@
+/* ============================================= */
+/* FINN - ESTILOS PERSONALIZADOS                 */
+/* Paleta de cores do logotipo:                  */
+/* - Azul escuro: #133C8B                       */
+/* - Azul: #20639B                               */
+/* - Verde água: #3CAEA3                         */
+/* - Verde lima: #A8D865                         */
+/* - Fundo: #000000 (Preto)                      */
+/* ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #000000;
+    color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar personalizada com as cores do logotipo */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0D0D0D;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #20639B, #3CAEA3);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #3CAEA3, #A8D865);
+}
+
+/* Animações suaves */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+/* Links e interações */
+a {
+    text-decoration: none;
+}
+
+/* Botões e elementos interativos */
+.hover-lift {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(60, 174, 163, 0.15);
+}
+
+/* Cards com brilho sutil (usando as cores do logotipo) */
+.glow-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.glow-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(60, 174, 163, 0.03), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+}
+
+.glow-card:hover::before {
+    opacity: 1;
+}
+
+/* Badge de status com cores do logotipo */
+.badge-success {
+    background: rgba(60, 174, 163, 0.15);
+    color: #3CAEA3;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.badge-danger {
+    background: rgba(255, 91, 110, 0.15);
+    color: #FF5B6E;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* Sidebar mobile - overlay */
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    z-index: 40;
+    display: none;
+}
+
+.sidebar-overlay.active {
+    display: block;
+}
+
+/* Responsividade extra para gráfico */
+@media (max-width: 480px) {
+    .grid-cols-2 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .text-2xl {
+        font-size: 1.25rem;
+    }
+
+    .p-5 {
+        padding: 1rem;
+    }
+}
+
+/* Impressão - melhorar legibilidade */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .bg-black {
+        background: white !important;
+    }
+
+    .bg-\[#0D0D0D\] {
+        background: #f5f5f5 !important;
+        border: 1px solid #ddd !important;
+    }
+
+    .text-white {
+        color: black !important;
+    }
+
+    .text-\[#666666\] {
+        color: #666 !important;
+    }
+
+    .border-\[#1A1A1A\] {
+        border-color: #ccc !important;
+    }
+}

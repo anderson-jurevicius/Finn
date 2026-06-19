@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FINN - Visão Geral</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Arquivo CSS personalizado -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="flex min-h-screen bg-black text-white font-['Inter']">
+
+        <!-- ============================================= -->
+        <!-- SIDEBAR (Menu Lateral)                        -->
+        <!-- ============================================= -->
+        <aside class="hidden lg:flex flex-col w-[280px] bg-[#0D0D0D] border-r border-[#1A1A1A] p-6 min-h-screen sticky top-0">
+
+            <!-- ========================================= -->
+            <!-- LOGOTIPO FINN (Atualizado)                -->
+            <!-- ========================================= -->
+            <div class="flex items-center gap-3 mb-10">
+
+                <!-- Símbolo: "F" estilizado com gradiente -->
+                <div class="w-11 h-11 rounded-xl flex items-center justify-center font-black text-2xl relative overflow-hidden"
+                     style="background: linear-gradient(135deg, #20639B, #3CAEA3, #A8D865);">
+                    <span class="text-white drop-shadow-lg" style="font-family: 'Inter', sans-serif; font-weight: 900; letter-spacing: -1px;">F</span>
+                    <!-- Seta de crescimento sutíl -->
+                    <div class="absolute -top-1 -right-1 w-4 h-4 flex items-center justify-center">
+                        <i class="fas fa-arrow-up text-white/60 text-[10px] transform rotate-45"></i>
+                    </div>
+                </div>
+
+                <!-- Texto FINN em Azul Escuro (#133C8B) -->
+                <span class="text-2xl font-extrabold tracking-tight" style="color: #133C8B; font-family: 'Inter', sans-serif; font-weight: 900; letter-spacing: 1px;">
+                    FINN
+                </span>
+                <span class="text-[10px] text-[#3CAEA3] font-semibold ml-1 opacity-60">v1.0</span>
+            </div>
+
+            <!-- Menu Principal -->
+            <nav class="flex-1 space-y-1">
+                <p class="text-[#666666] text-xs font-semibold uppercase tracking-wider mb-4">Principal</p>
+
+                <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#20639B]/10 text-[#20639B] transition-all hover:bg-[#20639B]/20">
+                    <i class="fas fa-th-large w-5 text-center"></i>
+                    <span>Visão geral</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#666666] transition-all hover:bg-white/5 hover:text-white">
+                    <i class="fas fa-list w-5 text-center"></i>
+                    <span>Extrato</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#666666] transition-all hover:bg-white/5 hover:text-white">
+                    <i class="fas fa-arrow-right w-5 text-center"></i>
+                    <span>Transferir</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#666666] transition-all hover:bg-white/5 hover:text-white">
+                    <i class="fas fa-credit-card w-5 text-center"></i>
+                    <span>Cartões</span>
+                </a>
+            </nav>
+
+            <!-- Usuário -->
+            <div class="border-t border-[#1A1A1A] pt-6 mt-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm"
+                         style="background: linear-gradient(135deg, #20639B, #3CAEA3); color: white;">
+                        AM
+                    </div>
+                    <div>
+                        <p class="text-sm font-semibold text-white">Ana Moura</p>
+                        <p class="text-xs text-[#666666]">Conta Corrente</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ============================================= -->
+        <!-- CONTEÚDO PRINCIPAL                            -->
+        <!-- ============================================= -->
+        <main class="flex-1 p-4 md:p-6 lg:p-8 overflow-x-hidden">
+
+            <!-- ========================================= -->
+            <!-- HEADER (Mobile + Desktop)                 -->
+            <!-- ========================================= -->
+            <header class="flex items-center justify-between mb-6 md:mb-8">
+
+                <!-- Logo Mobile (aparece apenas em telas menores) -->
+                <div class="flex items-center gap-3 lg:hidden">
+                    <!-- Símbolo "F" gradiente -->
+                    <div class="w-9 h-9 rounded-xl flex items-center justify-center font-black text-lg relative overflow-hidden"
+                         style="background: linear-gradient(135deg, #20639B, #3CAEA3, #A8D865);">
+                        <span class="text-white drop-shadow-lg" style="font-family: 'Inter', sans-serif; font-weight: 900;">F</span>
+                        <div class="absolute -top-0.5 -right-0.5 w-3 h-3 flex items-center justify-center">
+                            <i class="fas fa-arrow-up text-white/50 text-[7px] transform rotate-45"></i>
+                        </div>
+                    </div>
+                    <span class="text-xl font-extrabold tracking-tight" style="color: #133C8B; font-family: 'Inter', sans-serif; font-weight: 900; letter-spacing: 1px;">
+                        FINN
+                    </span>
+                </div>
+
+                <!-- Menu Mobile (Hamburguer) -->
+                <button class="lg:hidden text-white text-2xl hover:text-[#3CAEA3] transition-colors" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- Desktop: Data e Saudação -->
+                <div class="hidden lg:block">
+                    <h1 class="text-2xl font-bold text-white">Bom dia, Ana</h1>
+                    <p class="text-[#666666] text-sm">Terça-feira, 22 de abril de 2025</p>
+                </div>
+
+                <!-- Avatar Desktop (canto direito) -->
+                <div class="hidden lg:flex items-center gap-4">
+                    <i class="fas fa-bell text-[#666666] text-xl cursor-pointer hover:text-[#3CAEA3] transition-colors"></i>
+                    <div class="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm cursor-pointer"
+                         style="background: linear-gradient(135deg, #20639B, #3CAEA3); color: white;">
+                        AM
+                    </div>
+                </div>
+
+                <!-- Avatar Mobile -->
+                <div class="lg:hidden flex items-center gap-3">
+                    <i class="fas fa-bell text-[#666666] text-lg cursor-pointer hover:text-[#3CAEA3] transition-colors"></i>
+                    <div class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs"
+                         style="background: linear-gradient(135deg, #20639B, #3CAEA3); color: white;">
+                        AM
+                    </div>
+                </div>
+            </header>
+
+            <!-- ========================================= -->
+            <!-- CARDS DE RESUMO (4 cards)                -->
+            <!-- ========================================= -->
+            <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-6 mb-6 md:mb-8">
+
+                <!-- Card 1: Saldo Disponível -->
+                <div class="bg-[#0D0D0D] rounded-2xl p-5 border border-[#1A1A1A] hover:border-[#3CAEA3]/30 transition-colors">
+                    <p class="text-[#666666] text-sm font-medium">Saldo disponível</p>
+                    <p class="text-2xl md:text-3xl font-extrabold text-white mt-1">R$ 12.480,00</p>
+                    <p class="text-xs text-[#666666] mt-2">Conta corrente</p>
+                    <div class="mt-3 flex items-center gap-2 text-[#3CAEA3] text-sm">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+8% vs março</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Entradas -->
+                <div class="bg-[#0D0D0D] rounded-2xl p-5 border border-[#1A1A1A] hover:border-[#3CAEA3]/30 transition-colors">
+                    <p class="text-[#666666] text-sm font-medium">Entradas (abril)</p>
+                    <p class="text-2xl md:text-3xl font-extrabold text-[#3CAEA3] mt-1">R$ 6.200,00</p>
+                    <div class="mt-3 flex items-center gap-2 text-[#3CAEA3] text-sm">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+8% vs março</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Saídas -->
+                <div class="bg-[#0D0D0D] rounded-2xl p-5 border border-[#1A1A1A] hover:border-[#3CAEA3]/30 transition-colors">
+                    <p class="text-[#666666] text-sm font-medium">Saídas (abril)</p>
+                    <p class="text-2xl md:text-3xl font-extrabold text-[#FF5B6E] mt-1">R$ 3.140,00</p>
+                    <div class="mt-3 flex items-center gap-2 text-[#3CAEA3] text-sm">
+                        <i class="fas fa-arrow-down"></i>
+                        <span>-3% vs março</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: Limite do Cartão -->
+                <div class="bg-[#0D0D0D] rounded-2xl p-5 border border-[#1A1A1A] hover:border-[#3CAEA3]/30 transition-colors">
+                    <p class="text-[#666666] text-sm font-medium">Limite do cartão</p>
+                    <p class="text-2xl md:text-3xl font-extrabold text-white mt-1">R$ 4.500,00</p>
+                    <p class="text-xs text-[#666666] mt-2">R$ 1.280,00 usado</p>
+                    <div class="mt-3 w-full h-1.5 bg-[#1A1A1A] rounded-full overflow-hidden">
+                        <div class="h-full rounded-full" style="width: 28%; background: linear-gradient(90deg, #20639B, #3CAEA3, #A8D865);"></div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- ========================================= -->
+            <!-- ÚLTIMAS MOVIMENTAÇÕES + GRÁFICO           -->
+            <!-- ========================================= -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                <!-- Coluna Esquerda: Últimas Movimentações -->
+                <div class="lg:col-span-2 bg-[#0D0D0D] rounded-2xl p-5 md:p-6 border border-[#1A1A1A]">
+                    <div class="flex items-center justify-between mb-5">
+                        <h2 class="text-lg font-semibold text-white">Últimas movimentações</h2>
+                        <a href="#" class="text-[#3CAEA3] text-sm font-medium hover:underline">Ver todas</a>
+                    </div>
+
+                    <div class="space-y-4">
+
+                        <!-- Item 1: Netflix -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-[#141414] hover:bg-[#1A1A1A] transition-colors">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-[#FF5B6E]/20 text-[#FF5B6E] flex items-center justify-center">
+                                    <i class="fas fa-film"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-medium text-white">Netflix</p>
+                                    <p class="text-xs text-[#666666]">22 abr • Débito automático</p>
+                                </div>
+                            </div>
+                            <span class="text-[#FF5B6E] font-semibold">- R$ 39,90</span>
+                        </div>
+
+                        <!-- Item 2: Salário -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-[#141414] hover:bg-[#1A1A1A] transition-colors">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-[#3CAEA3]/20 text-[#3CAEA3] flex items-center justify-center">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-medium text-white">Salário</p>
+                                    <p class="text-xs text-[#666666]">20 abr • Crédito em conta</p>
+                                </div>
+                            </div>
+                            <span class="text-[#3CAEA3] font-semibold">+ R$ 5.200,00</span>
+                        </div>
+
+                        <!-- Item 3: Supermercado -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-[#141414] hover:bg-[#1A1A1A] transition-colors">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-[#FF5B6E]/20 text-[#FF5B6E] flex items-center justify-center">
+                                    <i class="fas fa-shopping-basket"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-medium text-white">Supermercado</p>
+                                    <p class="text-xs text-[#666666]">19 abr • Débito no cartão</p>
+                                </div>
+                            </div>
+                            <span class="text-[#FF5B6E] font-semibold">- R$ 214,00</span>
+                        </div>
+
+                        <!-- Item 4: Transferência Recebida -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-[#141414] hover:bg-[#1A1A1A] transition-colors">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-[#3CAEA3]/20 text-[#3CAEA3] flex items-center justify-center">
+                                    <i class="fas fa-arrow-left"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-medium text-white">Transferência recebida</p>
+                                    <p class="text-xs text-[#666666]">17 abr • PIX recebido</p>
+                                </div>
+                            </div>
+                            <span class="text-[#3CAEA3] font-semibold">+ R$ 800,00</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Movimentação Mensal (Gráfico Simulado) -->
+                <div class="bg-[#0D0D0D] rounded-2xl p-5 md:p-6 border border-[#1A1A1A]">
+                    <h2 class="text-lg font-semibold text-white mb-5">Movimentação mensal</h2>
+
+                    <!-- Gráfico de barras simulado com CSS -->
+                    <div class="flex items-end justify-between h-48 gap-2 mt-2">
+
+                        <!-- Novembro -->
+                        <div class="flex flex-col items-center flex-1">
+                            <div class="w-full rounded-t-sm" style="height: 65px; background: linear-gradient(180deg, #20639B, #3CAEA3);"></div>
+                            <span class="text-[#666666] text-xs mt-2">Nov</span>
+                        </div>
+
+                        <!-- Dezembro -->
+                        <div class="flex flex-col items-center flex-1">
+                            <div class="w-full rounded-t-sm" style="height: 82px; background: linear-gradient(180deg, #20639B, #3CAEA3);"></div>
+                            <span class="text-[#666666] text-xs mt-2">Dez</span>
+                        </div>
+
+                        <!-- Janeiro -->
+                        <div class="flex flex-col items-center flex-1">
+                            <div class="w-full rounded-t-sm" style="height: 55px; background: linear-gradient(180deg, #20639B, #3CAEA3);"></div>
+                            <span class="text-[#666666] text-xs mt-2">Jan</span>
+                        </div>
+
+                        <!-- Fevereiro -->
+                        <div class="flex flex-col items-center flex-1">
+                            <div class="w-full rounded-t-sm" style="height: 72px; background: linear-gradient(180deg, #20639B, #3CAEA3);"></div>
+                            <span class="text-[#666666] text-xs mt-2">Fev</span>
+                        </div>
+
+                        <!-- Março -->
+                        <div class="flex flex-col items-center flex-1">
+                            <div class="w-full rounded-t-sm" style="height: 68px; background: linear-gradient(180deg, #20639B, #3CAEA3);"></div>
+                            <span class="text-[#666666] text-xs mt-2">Mar</span>
+                        </div>
+
+                        <!-- Abril (Destaque) -->
+                        <div class="flex flex-col items-center flex-1">
+                            <div class="w-full rounded-t-sm shadow-lg" style="height: 90px; background: linear-gradient(180deg, #20639B, #3CAEA3, #A8D865); box-shadow: 0 0 20px rgba(60, 174, 163, 0.3);"></div>
+                            <span class="text-[#3CAEA3] text-xs font-bold mt-2">Abr</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Legenda do gráfico -->
+                    <div class="mt-6 pt-4 border-t border-[#1A1A1A] grid grid-cols-2 gap-2 text-sm">
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full" style="background: linear-gradient(135deg, #20639B, #3CAEA3);"></div>
+                            <span class="text-[#666666]">Entradas</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full bg-[#FF5B6E]"></div>
+                            <span class="text-[#666666]">Saídas</span>
+                        </div>
+                    </div>
+
+                    <!-- Resumo rápido -->
+                    <div class="mt-4 bg-[#141414] rounded-xl p-4 grid grid-cols-2 gap-2 text-center">
+                        <div>
+                            <p class="text-[#666666] text-xs">Entradas (abril)</p>
+                            <p class="text-[#3CAEA3] font-bold">R$ 6.200</p>
+                        </div>
+                        <div>
+                            <p class="text-[#666666] text-xs">Saídas (abril)</p>
+                            <p class="text-[#FF5B6E] font-bold">R$ 3.140</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ========================================= -->
+            <!-- RODAPÉ                                    -->
+            <!-- ========================================= -->
+            <footer class="mt-8 pt-4 border-t border-[#1A1A1A] text-center text-[#666666] text-xs">
+                <p>© 2025 <span style="color: #133C8B; font-weight: 800;">FINN</span>. Todos os direitos reservados.</p>
+                <p class="mt-1">Sistema de Controle de Gastos Pessoais v1.0</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- ============================================= -->
+    <!-- SCRIPT: Menu Mobile (Hamburguer)              -->
+    <!-- ============================================= -->
+    <script>
+        // Menu Mobile (funcionalidade básica)
+        const menuToggle = document.getElementById('menuToggle');
+        const sidebar = document.querySelector('aside');
+
+        menuToggle?.addEventListener('click', () => {
+            if (sidebar) {
+                sidebar.classList.toggle('hidden');
+                sidebar.classList.toggle('fixed');
+                sidebar.classList.toggle('inset-0');
+                sidebar.classList.toggle('z-50');
+                sidebar.classList.toggle('w-3/4');
+                sidebar.classList.toggle('max-w-xs');
+                sidebar.classList.toggle('bg-[#0D0D0D]');
+                sidebar.classList.toggle('p-6');
+                sidebar.classList.toggle('overflow-y-auto');
+            }
+        });
+
+        // Fechar sidebar ao clicar fora (mobile)
+        document.addEventListener('click', (e) => {
+            if (window.innerWidth < 1024) {
+                const sidebar = document.querySelector('aside');
+                const menuBtn = document.getElementById('menuToggle');
+                if (sidebar && !sidebar.classList.contains('hidden')) {
+                    if (!sidebar.contains(e.target) && !menuBtn?.contains(e.target)) {
+                        sidebar.classList.add('hidden');
+                        sidebar.classList.remove('fixed', 'inset-0', 'z-50', 'w-3/4', 'max-w-xs', 'overflow-y-auto');
+                    }
+                }
+            }
+        });
+
+        // Ajustar comportamento ao redimensionar
+        window.addEventListener('resize', () => {
+            const sidebar = document.querySelector('aside');
+            if (window.innerWidth >= 1024) {
+                sidebar?.classList.remove('hidden', 'fixed', 'inset-0', 'z-50', 'w-3/4', 'max-w-xs', 'overflow-y-auto');
+                sidebar?.classList.add('lg:flex');
+            } else {
+                sidebar?.classList.remove('lg:flex');
+                sidebar?.classList.add('hidden');
+            }
+        });
+    </script>
+
+</body>
+</html>
