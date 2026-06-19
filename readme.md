@@ -38,4 +38,4 @@ A interface segue o design system do FINN com:
 - Tema escuro (dark mode) com fundo preto
 - Gradientes nas cores do logotipo (#20639B, #3CAEA3, #A8D865)
 - Tipografia Inter
-- Bordas arredondadas e cards com efeito glow
+- Bordas arredondadas e cards com efeito glowgit add README.md
